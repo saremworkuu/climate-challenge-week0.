@@ -1,11 +1,19 @@
-pandas
-numpy
-scipy
-matplotlib
-seaborn
-plotly
-streamlit
-pytest
+# Core data stack
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.13.0
+
+# Visualisation
+matplotlib==3.9.0
+seaborn==0.13.2
+plotly==5.22.0
+
+# Notebook
+jupyterlab==4.2.1
+ipykernel==6.29.4
+
+# Dashboard
+streamlit==1.35.0
 
 # Testing
 pytest==8.2.1

@@ -3,5 +3,3 @@ data/
 .ipynb_checkpoints/
 **pycache**/
 .env
-venv/
-checkpoints/
